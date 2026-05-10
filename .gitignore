@@ -1,0 +1,9 @@
+.DS_Store
+/agentnoti
+/bin/
+/dist/
+coverage.out
+
+# Local config can contain webhook URLs and tokens.
+agentnoti.toml
+*.local.toml

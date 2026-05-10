@@ -1,0 +1,49 @@
+# Copy this to ~/.config/agentnoti/config.toml for global use.
+# You can also copy it to ./agentnoti.toml for repo-local testing.
+default = ["local"]
+
+[[destinations]]
+name = "local"
+provider = "webhook"
+url = "http://127.0.0.1:8787/notify"
+
+# Real provider examples:
+#
+# [[destinations]]
+# name = "work"
+# provider = "slack.webhook"
+# url = "env:SLACK_WEBHOOK_URL"
+#
+# [[destinations]]
+# name = "discord"
+# provider = "discord.webhook"
+# url = "env:DISCORD_WEBHOOK_URL"
+#
+# [[destinations]]
+# name = "phone"
+# provider = "telegram"
+# bot_token = "env:TELEGRAM_BOT_TOKEN"
+# chat_id = "123456789"
+#
+# [[destinations]]
+# name = "email"
+# provider = "email.smtp"
+# host = "smtp.gmail.com"
+# port = 587
+# username = "you@example.com"
+# password = "file:/Users/you/.config/agentnoti/secrets/email-smtp-password"
+# from = "you@example.com"
+# to = ["you@example.com"]
+# tls = "auto"
+#
+# [[destinations]]
+# name = "imessage"
+# provider = "imessage.imsg"
+# cli_path = "imsg"
+# to = ["+15555550123"]
+# service = "auto"
+# region = "US"
+#
+# [[destinations]]
+# name = "macos"
+# provider = "macos.notification"
